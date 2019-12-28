@@ -6,3 +6,5 @@ doxygen_sqlite3.db
 html
 /.vs
 *.DS_Store
+config.bat
+node_modules
